@@ -1,0 +1,1 @@
+/mnt/c/Users/Dhanesh/rust_pipeline_aadukalam/target/debug/libadd_json_field.so: /mnt/c/Users/Dhanesh/rust_pipeline_aadukalam/pipeline_abi/src/lib.rs /mnt/c/Users/Dhanesh/rust_pipeline_aadukalam/plugins/add_json_field/src/lib.rs

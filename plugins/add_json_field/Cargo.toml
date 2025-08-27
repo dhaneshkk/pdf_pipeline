@@ -1,0 +1,12 @@
+[package]
+name = "add_json_field"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pipeline_abi = { path = "../../pipeline_abi" }
+serde_json = "1.0"
+chrono = "0.4"

@@ -1,0 +1,8 @@
+[package]
+name = "pipeline_runner"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+pipeline_abi = { path = "../pipeline_abi" }
+libloading = "0.8" # For loading dynamic libraries
+anyhow = "1.0" # For easy error handling

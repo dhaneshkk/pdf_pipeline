@@ -1,0 +1,21 @@
+# /mnt/c/Users/Dhanesh/rust_pipeline_aadukalam/Cargo.toml
+
+[workspace]
+resolver = "2"
+members = [
+    "pipeline_abi",
+    "pipeline_runner",
+    "plugins/text_to_uppercase",
+    "plugins/add_json_field",
+]
+
+# You can also add shared settings for all members here
+[workspace.dependencies]
+# Example: If many crates used serde, you could define it here
+# serde_json = "1.0"
+
+[profile.release]
+# Good practice for plugins and performance-sensitive code
+lto = true
+codegen-units = 1
+strip = true

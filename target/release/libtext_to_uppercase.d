@@ -1,0 +1,1 @@
+/mnt/c/Users/Dhanesh/rust_pipeline_aadukalam/target/release/libtext_to_uppercase.so: /mnt/c/Users/Dhanesh/rust_pipeline_aadukalam/pipeline_abi/src/lib.rs /mnt/c/Users/Dhanesh/rust_pipeline_aadukalam/plugins/text_to_uppercase/src/lib.rs
